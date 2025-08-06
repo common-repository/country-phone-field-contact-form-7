@@ -80,10 +80,18 @@
 	display:inline-block;
 	width:20px
 }
-@media (max-width: 500px){
-	.country-select .country-list{
-		white-space:normal
-	}
+@media screen and (max-width: 768px) {
+  .country-select .country-list {
+    position: fixed;
+    left: 10%;
+    right: 10%;
+    top: 20%;
+    width: 80%;
+    max-height: 60%;
+    z-index: 9999;
+    white-space: normal;
+    overflow-y: scroll;
+  }
 }
 .country-select .country-list .divider{
 	padding-bottom:5px;
